@@ -1,0 +1,33 @@
+
+div.o:     file format pe-i386
+
+
+Disassembly of section .text:
+
+00000000 <_main>:
+   0:	55                   	push   ebp
+   1:	89 e5                	mov    ebp,esp
+   3:	83 e4 f0             	and    esp,0xfffffff0
+   6:	83 ec 20             	sub    esp,0x20
+   9:	e8 00 00 00 00       	call   e <_main+0xe>
+   e:	c7 44 24 1c 0a 00 00 	mov    DWORD PTR [esp+0x1c],0xa
+  15:	00 
+  16:	c7 44 24 18 f7 34 3d 	mov    DWORD PTR [esp+0x18],0xd3d34f7
+  1d:	0d 
+  1e:	8b 44 24 18          	mov    eax,DWORD PTR [esp+0x18]
+  22:	99                   	cdq    
+  23:	f7 7c 24 1c          	idiv   DWORD PTR [esp+0x1c]
+  27:	89 44 24 14          	mov    DWORD PTR [esp+0x14],eax
+  2b:	8b 44 24 14          	mov    eax,DWORD PTR [esp+0x14]
+  2f:	89 44 24 0c          	mov    DWORD PTR [esp+0xc],eax
+  33:	8b 44 24 1c          	mov    eax,DWORD PTR [esp+0x1c]
+  37:	89 44 24 08          	mov    DWORD PTR [esp+0x8],eax
+  3b:	8b 44 24 18          	mov    eax,DWORD PTR [esp+0x18]
+  3f:	89 44 24 04          	mov    DWORD PTR [esp+0x4],eax
+  43:	c7 04 24 00 00 00 00 	mov    DWORD PTR [esp],0x0
+  4a:	e8 00 00 00 00       	call   4f <_main+0x4f>
+  4f:	b8 00 00 00 00       	mov    eax,0x0
+  54:	c9                   	leave  
+  55:	c3                   	ret    
+  56:	90                   	nop
+  57:	90                   	nop
